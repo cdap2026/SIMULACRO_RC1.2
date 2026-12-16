@@ -1,0 +1,5 @@
+Esta carpeta contiene index.html y el proyecto Android.
+
+Para crear el APK: súbela a un repositorio GitHub, entra en Actions y descarga el artefacto `simulacro-ciencias-rc1-1-debug-apk` cuando termine `Build APK - Simulacro RC1.1`.
+
+El APK generado por Actions será de depuración. Para compilar localmente, requiere Android Studio, JDK 17, Android SDK Platform 35 y Build Tools 35.0.0.
